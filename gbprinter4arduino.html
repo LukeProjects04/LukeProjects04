@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GBPrinter4Arduino · LukeProjects04</title><link rel="icon" href="favicon.png"><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="win"><div class="title"><span class="sys"></span><span class="t">LukeProjects04 - [GBPrinter4Arduino]</span><span class="ctl"><b>▼</b><b>▲</b></span></div>
+<div class="menu"><a href="index.html"><u>H</u>ome</a><a href="neo-shell.html"><u>N</u>EO-SHELL</a><a href="gbprinter4arduino.html" class=on><u>G</u>BPrinter4Arduino</a><a href="plotter-studio.html"><u>P</u>lotter Studio</a><a href="idea-workbench.html"><u>I</u>DEA Workbench</a></div>
+<main class="doc">
+<div class="banner"><img src="img/header-gb.jpg" alt="GBPrinter4Arduino" class=""></div>
+<section class="sec row imgl s2"><div><img src="img/gb-prints.jpg" alt="Stampe" class=""></div><div><h2>Introduzione</h2>
+<p>GBPrinter4Arduino è un progetto nato con l'ambizione di rendere la stampante non solo capace di stampare immagini tramite una SD card, ma anche un sistema pseudo plotter comandabile tramite un terminale dentro Arduino UNO, permettendo di disegnare figure e disegni geometrici come grafici e immagini in formato plotter.</p>
+<p>Un altro obiettivo è renderlo un prototipo di espansione "Plug&amp;Play" per il NEO-Shell, collegando i due dispositivi tramite I2C e inviando alla stampante la matematica per disegnare o scrivere del testo.</p></div></section>
+<section class="sec row imgr s2"><div><h2>Come Funziona?</h2>
+<p>Il programma funge da ponte comunicante tra PC / scheda SD e GameBoy Printer.</p>
+<p>A causa della limitata RAM del microcontrollore, il software non memorizza il disegno internamente. Utilizza invece un motore grafico integrato che elabora forme e testi scrivendoli direttamente su un file salvato nella scheda SD, usandola come una vera e propria "lavagna virtuale".</p>
+<p>Al momento della stampa, il programma si interfaccia con il microcontrollore della stampante simulando il protocollo originale. Trasmette il disegno leggendolo dalla SD e inviandolo alla stampante sotto forma di strisce di byte, che corrispondono ai pixel dell'immagine.</p>
+<p class="red big">ATTENZIONE!</p><p>Il programma eseguito sotto Arduino è pensato esclusivamente per stampare immagini in formato binario (<b>.GBP</b>), per cui non converte in autonomia immagini (BMP, JPG, PNG ecc.)</p></div><div><img src="img/gb-printer-module.jpg" alt="Stampante con modulo" class=""></div></section>
+<section class="sec center"><h2>Important!</h2><p class="narrow">I would like to clarify that the LS-NEO Shell project was not conceived and developed by a team of experts or a company specializing in IT and programming, but rather from the dream and passion of a guy who, driven by determination, set out to create this language for recreational purposes, with the aim of making it available to everyone.</p></section>
+<section class="sec center"><div class="cols3">
+<div><img src="img/gb-installer.jpg" alt="Installer" class=""><h3>Driver I2C Ufficiale per LS-NEO SHELL</h3><p>Il progetto nasce anche con lo scopo di essere utilizzato sotto NEO-SHELL come driver aggiuntivo collegabile tramite ISR I2C! Permette di accedere allo stesso modo come su monitor seriale ed agevolare gli stessi servizi.</p></div>
+<div><img src="img/gb-editor.jpg" alt="Editor" class="px"><h3>Supporto di un editor interno per creare immagini e font personalizzati</h3><p>È possibile stampare immagini o disegni e creare font personalizzati da inserire come testo.</p></div>
+<div><img src="img/gb-terminal.jpg" alt="Terminale" class="px"><h3>Terminale interno per il controllo del driver</h3><p>Dispone di un piccolo terminale che permette di eseguire funzioni specifiche che facilitano il controllo diretto della stampante.</p></div></div></section>
+<section class="sec center"><img src="img/gb-wide.jpg" alt="Stampe realizzate" class="wideimg"><h2>DOWNLOADS</h2></section>
+<section class="sec row imgl s2"><div><img src="img/gb-cover.jpg" alt="GBPrinter 4 Arduino" class=""></div><div><h2>Download GBPrinter Version 1.0</h2><p><b>This package include:</b></p>
+<p>♦ Installer (ATmega 328P) win64x</p><a class="btn wide" href="https://drive.google.com/file/d/1YJeqStdinepi1cxsnKhBe9yGHIUgx07W/view?usp=sharing" target="_blank" rel="noopener">Download GBPrinter4Arduino</a>
+<p>♦ GBPrinter Studio editor<br><b class="red">ATTENTION: THIS IS A DEMO VERSION!</b></p><a class="btn wide" href="https://drive.google.com/file/d/1STB5wgbPa5UjmQJUzf89JaWV1g0DmMAu/view?usp=sharing" target="_blank" rel="noopener">Download GBPrinter studio editor (BETA)</a>
+<p>♦ Introductory guide</p><a class="btn wide" href="https://drive.google.com/file/d/1YJeqStdinepi1cxsnKhBe9yGHIUgx07W/view?usp=sharing" target="_blank" rel="noopener">Download Manuals</a></div></section>
+</main>
+<div class="status"><span>© 2026 LukeProjects04 · Luca Fogli</span><span><a href="mailto:lukeprojects04@gmail.com">lukeprojects04@gmail.com</a></span></div></div></body></html>
